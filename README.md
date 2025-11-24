@@ -2,7 +2,6 @@
 - 👀 I’m interested in automations and data analytics
 - 🌱 I’m currently designing different models of a lightweight, versatile data platforms
 - 📫 How to reach me ... Like you want to. The best way is via my linkedin.com/in/tpagacz
-- 📺 Video tutorials? Sure. You can find them on youtube.com/@tompagacz
 
 <!---
 tomaszpagacz/tomaszpagacz is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
